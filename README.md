@@ -2,7 +2,7 @@
 
 Software and platform engineer working on cloud and ML infrastructure.
 
-**Languages:** Java · Go · Python · TypeScript
+**Languages:** Java · Go · Python
 
 **Cloud & platform:** AWS · GCP · Kubernetes · Docker · Terraform · Helm · Rancher Fleet · GitLab CI/CD
 
